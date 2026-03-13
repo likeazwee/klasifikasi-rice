@@ -45,7 +45,7 @@ Grafik *Learning Curve* digunakan untuk menganalisa apakah model mengalami *over
 
 ## 🚀 Panduan Instalasi dan Penggunaan
 
-**Catatan Penting:** Karena alasan ukuran file, dataset citra **tidak disertakan** di dalam repositori ini. 
+**Catatan Penting:** Karena alasan ukuran file, dataset citra **tidak disertakan** di dalam repositori ini, jadi download datasetnya terlebih dahulu pada kaggle. Link: https://www.kaggle.com/datasets/muratkokludataset/rice-image-dataset. 
 
 ### 1. Persiapan Dataset
 Unduh "Rice Image Dataset" dan letakkan di dalam *root* folder proyek ini dengan nama folder `Rice_Image_Dataset`. Struktur foldernya wajib seperti ini:
