@@ -1,0 +1,4 @@
+.venv/
+Rice_Image_Dataset/
+__pycache__/
+*.pyc
