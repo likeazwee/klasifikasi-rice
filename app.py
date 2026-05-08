@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 DATA_DIR = 'Rice_Image_Dataset'
-MAX_IMAGES_PER_CLASS = 2000 # Batasi sampel per kelas untuk uji coba awal. Ubah ke None untuk seluruh dataset.
+MAX_IMAGES_PER_CLASS = 2000 
 
 def extract_morphological_features(img_path):
     """
