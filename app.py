@@ -7,9 +7,6 @@ from sklearn.metrics import classification_report, confusion_matrix, accuracy_sc
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-# ==========================================
-# KONFIGURASI
-# ==========================================
 DATA_DIR = 'Rice_Image_Dataset'
 MAX_IMAGES_PER_CLASS = 2000 # Batasi sampel per kelas untuk uji coba awal. Ubah ke None untuk seluruh dataset.
 
